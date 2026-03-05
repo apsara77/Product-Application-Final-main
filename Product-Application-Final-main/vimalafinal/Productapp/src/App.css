@@ -1,0 +1,16 @@
+#root {
+  max-width: 1280px;
+  /* margin: 0 auto; */
+  /* padding: 2rem; */
+  text-align: center;
+}
+
+/* App.css - Clean Signup Form Styling */
+
+/* Base Styles */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #f8fafc; /* Soft light gray background */
+
+  color: #1e293b; /* Dark blue-gray text */
+}
